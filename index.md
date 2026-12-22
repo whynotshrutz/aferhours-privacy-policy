@@ -80,7 +80,7 @@ For questions, privacy concerns, or requests relating to this policy, contact:
 
 **Application:** AfterHours  
 **Application owner:** Shruti Dutta  
-**Contact email:** [INSERT YOUR CONTACT EMAIL]
+**Contact email:**. shrutidutta8403@gmail.com
 
 ---
 
